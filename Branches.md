@@ -15,5 +15,5 @@
 
 ## the `production` branch
 
-  Only when an event is accepted to [deployment](Event workflow#deploy), it is merged to production.
+  Only when an event is accepted to [deployment](Event workflow#deployment), it is merged to production.
   A web hook will deploy changes in `production` to master, and thereby publish the new content.
