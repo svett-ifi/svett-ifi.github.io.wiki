@@ -1,4 +1,7 @@
 #Creating new events
+
+We use [Trello](https://trello.com/b/0CKBblRh/foredrag) track progress on events.
+
 Events/talk are passed through different stages to ensure quality. This is the document describing that workflow.
 
 There are 5 stages, or life cycles, if you will. They each have exit criteria that will allow an event to be moved to the next phase.
