@@ -4,7 +4,7 @@
 
 ## the `staging` branch
 
-  When an event is accepted for [staging](Event-workflow.md#Staging), it is merged to this branch.
+  When an event is accepted for [staging](Event workflow#staging), it is merged to this branch.
   The branch from which the event was merged is not destroyed after this.
 
   Anyone can contribute to the `staging` branch. This is done with a PR.
@@ -15,5 +15,5 @@
 
 ## the `production` branch
 
-  Only when an event is accepted to [deployment](Event-workflow.md#Deploy), it is merged to production.
+  Only when an event is accepted to [deployment](Event workflow#deploy), it is merged to production.
   A web hook will deploy changes in `production` to master, and thereby publish the new content.
