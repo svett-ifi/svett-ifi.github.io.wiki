@@ -39,6 +39,8 @@ When it is possible to set a deadline, update events on facebook/meetup.com and 
 - Formatting and design
 - Perform user testing<sup>\*</sup>
 - Set event date
+- Set event date social media events (fb, meetup)
+- Set date on flyers
 
 <sub>\* Try the content out on someone who is not familiar with the subject.</sub>
 
@@ -46,9 +48,10 @@ Exit criteria: Event/blog post is reviewed by author and 1 board member (not the
 
 ### Deployment
 
-Deploy event to blog.
-Review the blog post a final time.
-Invite people to events.
+- Deploy event to blog.
+- Review the blog post a final time.
+- Invite people to events.
+- Print and hand out flyers.
 
 Exit criteria: Event has taken place.
 
